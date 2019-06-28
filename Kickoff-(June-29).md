@@ -8,7 +8,7 @@ Welcome to the meetings_2019 wiki!
 * What do you do for a living
 *  Most memorable incident in University Days
 
-## Motive/Why are we gathered here - (Arindam - 10 mins)
+## Motive/Why are we gathered here - (10 mins)
 * Motive and background
 * Wiki 
 
@@ -33,5 +33,6 @@ Discuss ideas to fully launch this platform. Some core objectives being -
 * Frequency
 * Need owners
 
+# Participants
 # Action items task distribution
 # Agenda and time for next meeting
