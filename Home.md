@@ -1,1 +1,1 @@
-Welcome to the meetings_2019 wiki!
+Kick off meeting - https://github.com/assam-university-alumni/meetings_2019/wiki/Kickoff-(June-29)
