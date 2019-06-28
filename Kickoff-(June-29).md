@@ -10,7 +10,7 @@ Welcome to the meetings_2019 wiki!
 
 ## Motive/Why are we gathered here - (10 mins)
 * Motive and background
-* Wiki 
+* [Wiki](https://github.com/assam-university-alumni/aucs-welcome/wiki) 
 
 ## Ideas (20 mins)
 Discuss ideas to fully launch this platform. Some core objectives being - 
